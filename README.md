@@ -15,7 +15,7 @@ The project demonstrates original data collection, relational database design, d
 | Studio Albums            |         9 |
 | Songs Analyzed           |       100 |
 | Release Span             | 1993–2016 |
-| Recorded Musical Events  |       254 |
+| Recorded Musical Events  |       255 |
 | Modal Interchange Events |       115 |
 | Metric Transitions       |        80 |
 | Chromatic Harmony Events |        19 |
