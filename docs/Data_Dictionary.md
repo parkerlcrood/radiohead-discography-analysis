@@ -64,7 +64,6 @@ Types, nullability and enforced keys below follow `00_create_tables.sql`. Logica
 
 - Albums.album_id → Songs.album_id: logical one-to-many relationship.
 - Songs.song_id → MusicalEvents.song_id: logical one-to-many relationship.
-- The exported schema enforces primary keys on Albums and Songs only. It contains no foreign-key constraints or MusicalEvents primary key.
 - In the supplied workbook, the 254 identified events have unique event IDs and all reference existing songs.
 
 ## 3. Analytical views
@@ -110,7 +109,6 @@ All nine MusicalEvents columns are retained. In the current dataset, the predica
 | `METER_CHANGE` | `METER_TRANSITION`        |    80 | Transition between established meters                                                          |
 | `ODD_TIME`     | `ODD_METER`               |     7 | Observation of an odd meter without a transition                                               |
 | `POLYMETER`    | `SIMULTANEOUS_METERS`     |     4 | Concurrent metric patterns                                                                     |
-| `POLYRHYTHM`   | `MULTIPLE_RHYTHMS`        |     1 | Concurrent rhythmic patterns                                                                   |
 | `SCALE_CHANGE` | `DIATONIC_TO_SYMMETRICAL` |     1 | Transition from a diatonic to a symmetrical scale                                              |
 | `TEMPO_CHANGE` | `BPM_CHANGE`              |     1 | Change in recorded tempo                                                                       |
 
@@ -133,7 +131,6 @@ All nine MusicalEvents columns are retained. In the current dataset, the predica
 | Polymeter            | `4/4 + 5/8`          | Concurrent meters          |
 | Chord relationship   | `III`, `iii`, `V/ii` | Roman numeral relationship |
 | Tempo                | `79BPM`              | Tempo in beats per minute  |
-| Polyrhythm           | `2:3`                | Rhythmic ratio             |
 
 State columns are context-dependent, not uniformly before/after chord fields. Missing states can be intentional: chromatic anchors and tritone substitutions have no recorded state pair in this workbook; secondary dominants and chromatic mediants use new_state for the Roman numeral relationship. Odd-meter observations may only populate previous_state. Consult notes for context rather than imputing a missing state.
 
