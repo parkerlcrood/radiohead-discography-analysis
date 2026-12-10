@@ -1,0 +1,312 @@
+event_id,song_id,timestamp_seconds,event_type,previous_state,new_state,event_classification,confidence,notes
+EVT1,SG1,6,METER_CHANGE,6/8,5/8,METER_TRANSITION,HIGH,Passage shifts from 6/8 to 5/8 every fourth bar in the intro and outro
+EVT2,SG1,7,METER_CHANGE,5/8,6/8,METER_TRANSITION,HIGH,"Passage ends with the 5/8 bar, starting in 6/8 again"
+EVT3,SG1,14,MODULATION,E_AEOLIAN,E_MIXOLYDIAN,MODAL_INTERCHANGE,HIGH,"Progression revolves around D, E, Em, Cadd9, G ; D and E belong to E mixolydian; Em, Cadd9, and G to E aeolian"
+EVT4,SG2,5,MODULATION,,III,CHROMATIC_MEDIANT,HIGH,"G to B is a I to III movement, which is not explainable by modal interchange but is a chromatic mediant instead"
+EVT5,SG2,15,MODULATION,G_IONIAN,G_AEOLIAN,MODAL_INTERCHANGE,MEDIUM,Chord Cm in a progression with key of G ionian is interpreted as borrowed from Aeolian as a iv is not present in Ionian; Phrygian or Locrian are also possible
+EVT6,SG3,45,MODULATION,A_IONIAN,A_AEOLIAN,MODAL_INTERCHANGE,MEDIUM,"Chords G and Dsus4 in the chord progression are not a part of the beginning mode of A Ionian, instead being present in A Aeolian; Mixolydian or Dorian are also possible"
+EVT7,SG6,23,MODULATION,G_IONIAN,G_DORIAN,MODAL_INTERCHANGE,HIGH,C7 does not exist in G Ionian but is heavily used throughout the song; chord is borrowed from the Dorian mode of G
+EVT8,SG7,3,METER_CHANGE,4/4,2/4,METER_TRANSITION,HIGH,Intro/verse/interlude pattern is two bars of 4/4 followed by a bar of 2/4 then by two more bars of 4/4
+EVT9,SG7,4,METER_CHANGE,2/4,4/4,METER_TRANSITION,HIGH,Continued from last entry
+EVT10,SG7,43,MODULATION,A_IONIAN,A_PHRYGIAN,MODAL_INTERCHANGE,HIGH,"Chorus progression goes IV-iii-bIII-ii-bII-bVII; the bIII, bII, bVII all best fit into the Phrygian mode of A"
+EVT11,SG8,2,METER_CHANGE,4/4,2/4,METER_TRANSITION,HIGH,Intro/verse/chorus/interlude/outro pattern is two bars of 4/4 followed by a bar of 2/4
+EVT12,SG8,3,METER_CHANGE,2/4,4/4,METER_TRANSITION,HIGH,Continued from last entry
+EVT13,SG8,35,MODULATION,G_IONIAN,G_LYDIAN,MODAL_INTERCHANGE,HIGH,A7 chord in the prechrous does not exist in G Ionian and is interpreted as borrowed from G Lydian
+EVT14,SG8,38,MODULATION,G_IONIAN,G_AEOLIAN,MODAL_INTERCHANGE,MEDIUM,"Cm chord, the minor iv in the prechorus does not exist in G Ionian and is interpreted as borrowed from G Aeolian; Phrygian or Locrian are also possible"
+EVT15,SG10,23,MODULATION,G_IONIAN,G_LYDIAN,MODAL_INTERCHANGE,MEDIUM,"A7 (bVII) chord in verse progression belongs to G Lydian, not G Ionian where the rest of the chords are; could be interpreted as D Ionian borrowing C from Mixolydian"
+EVT16,SG12,84,MODULATION,D_IONIAN,D_MIXOLYDIAN,MODAL_INTERCHANGE,HIGH,"Cmaj7 (bVIImaj7) chord in the interlude belongs to D Mixolydian, not D Ionian which is the primary key of the song"
+EVT17,SG13,15,MODULATION,E_IONIAN,E_AEOLIAN,MODAL_INTERCHANGE,HIGH,"Intro/outro progression is I-IV-v-iv, verse progression uses measures of Vsus4-V-v and IV-Ivadd#1-IV; the non-Ionian chords (v, iv) belong to Aeolian"
+EVT18,SG13,90,MODULATION,E_IONIAN,E_MIXOLYDIAN,MODAL_INTERCHANGE,HIGH,Chorus profression is I-Imaj7-I7; the only mode to borrow I7 from is Mixolydian
+EVT19,SG14,64,MODULATION,G_IONIAN,G_LYDIAN,MODAL_INTERCHANGE,MEDIUM,"Song could be in D Mixolydian but either way A (II) is a borrowed chord, assuming song in G Ionian, borrowed from G Lydian"
+EVT20,SG14,87,MODULATION,G_IONIAN,G_DORIAN,MODAL_INTERCHANGE,MEDIUM,"Song could be in D Mixolydian but either way C7 (IV7) is a borrowed chord, assuming song in G Ionian, borrowed from G Dorian"
+EVT21,SG17,21,METER_CHANGE,4/4,6/4,METER_TRANSITION,HIGH,Song measures are a bar of 6/4 followed by two bars of 4/4
+EVT22,SG17,24,METER_CHANGE,6/4,4/4,METER_TRANSITION,HIGH,Continued from last entry
+EVT23,SG18,0,MODULATION,A_IONIAN,A_PHRYGIAN,MODAL_INTERCHANGE,HIGH,C6 (bIII6) & Bbmaj7add#11 in intro come from the parallel mode of A Phrygian
+EVT24,SG18,2,MODULATION,A_IONIAN,A_LYDIAN,MODAL_INTERCHANGE,HIGH,B7 (and variants used) & Aadd#11 come from the parallel mode of A Lydian
+EVT25,SG19,3,MODULATION,C_IONIAN,C_AEOLIAN,MODAL_INTERCHANGE,MEDIUM,Eb in intro could be borrowed from C Aeolian although Phrygian and Locrian are also possible
+EVT26,SG19,4,MODULATION,C_IONIAN,C_LYDIAN,MODAL_INTERCHANGE,HIGH,D in intro is borrowed from the parallel Lydian mode
+EVT27,SG19,5,SCALE_CHANGE,C_IONIAN,C_OCTATONIC,DIATONIC_TO_SYMMETRICAL,HIGH,"Scale used throughout the main riff of the song is an octatonic scale starting on C, a non-diatonic scale that works in a Whole-Half Stop (& vice versa) pattern throughout"
+EVT28,SG19,20,MODULATION,C_IONIAN,C_AEOLIAN,MODAL_INTERCHANGE,HIGH,Ab & Bb in borrowed from the parallel Aeolian mode
+EVT29,SG19,41,MODULATION,C_IONIAN,C_LOCRIAN,MODAL_INTERCHANGE,HIGH,Gb in prechorus borrowed from the parallel Locrian mode
+EVT30,SG19,47,MODULATION,,,TRITONE_SUBSTITUTION,MEDIUM,"Gb7 in chorus could be secondary dominant of B but resolving to the IVmaj7 gives a fair reason to be a tritone sub, Gb7 does not exist in any parallel mode of C"
+EVT31,SG19,124,MODULATION,C_IONIAN,C_PHRYGIAN,MODAL_INTERCHANGE,HIGH,Db (bII) in guitar solo borrowed from Phrygian mode
+EVT32,SG20,2,MODULATION,G_MIXOLYDIAN,G_AEOLIAN,MODAL_INTERCHANGE,HIGH,"Cm, Eb belong to the parallel Aeolian scale of G; later in the song Am7dim5, Bb, Gm7 & Cm6 are used which also fit here"
+EVT33,SG20,8,MODULATION,G_MIXOLYDIAN,G_HARMONIC_MAJOR,MODAL_INTERCHANGE,MEDIUM,"F#dim7/D# & F#dim7 & Cmdim5/G belong to G Harmonic Major, the chords implying a G scale with a b6 but a natural 7, which does not exist in any diatonic scales; F#dim7 can also be in Ionian"
+EVT34,SG20,221,MODULATION,G_MIXOLYDIAN,G_LOCRIAN,MODAL_INTERCHANGE,MEDIUM,"C# could only come from the parallel Locrian mode of G, assuming a diatonic mode"
+EVT35,SG21,200,MODULATION,G_IONIAN,G_AEOLIAN,MODAL_INTERCHANGE,HIGH,Bb6 that ends the song is borrowed from the parallel Aeolian mode of G
+EVT36,SG22,4,MODULATION,D_MIXOLYDIAN,D_IONIAN,MODAL_INTERCHANGE,HIGH,A7sus4 chord that appears throughout song is borrowed from the parallel Ionian mode of D
+EVT37,SG22,13,METER_CHANGE,6/4,4/4,METER_TRANSITION,HIGH,Measure that transitions intro to verse 1 shifts meter to 4/4 from 6/4
+EVT38,SG22,130,METER_CHANGE,4/4,6/4,METER_TRANSITION,HIGH,Interlude shifts meter back to 6/4
+EVT39,SG22,144,METER_CHANGE,6/4,4/4,METER_TRANSITION,HIGH,Verse shifts meter to 4/4
+EVT40,SG22,212,METER_CHANGE,4/4,6/4,METER_TRANSITION,HIGH,Outro shifts meter from 4/4 to 6/4
+EVT41,SG23,151,MODULATION,C_LYDIAN,D_LYDIAN,KEY_CHANGE,HIGH,Guitar solo after chorus 2 shifts the rest of the song to a key up a full step
+EVT42,SG25,0,MODULATION,A_IONIAN,A_AEOLIAN,MODAL_INTERCHANGE,HIGH,"Intro riff contains chords from A Ionian (A/C#), A Aeolian (Fmaj7, C6), and shared between both (B7sus4, A5, Esus4, Asus2); Ionian is better shown in the verse."
+EVT43,SG25,26,MODULATION,A_IONIAN,A_LYDIAN,MODAL_INTERCHANGE,HIGH,"Verse progression shifts between A, Ab5, Asus4, Asus2: Ab5 is borrowed from Lydian. Refrain contains a B7 which belongs to A Lydian."
+EVT44,SG26,11,MODULATION,G_AEOLIAN,G_DORIAN,MODAL_INTERCHANGE,HIGH,"Intro/verse 1 progression contains chords that plant the song in G Aeolian, the chords E7b5, E7sus4, Em7 introduce a natural 6 while staying in minor; which can be observed in G Dorian"
+EVT45,SG26,54,MODULATION,,V/ii,SECONDARY_DOMINANT,MEDIUM,"E7 in refrain and bridge does not belong to a diatonic mode of G, but can be shown as a V7/ii"
+EVT46,SG26,120,MODULATION,G_AEOLIAN,G_PHRYGIAN,MODAL_INTERCHANGE,HIGH,Ab6 and Bb in interlude belong to G Phrygian
+EVT47,SG26,132,METER_CHANGE,4/4,7/8,METER_TRANSITION,HIGH,Bars in interlude shift to 7/8 from 4/4
+EVT48,SG26,132,MODULATION,G_AEOLIAN,G_MIXOLYDIAN,MODAL_INTERCHANGE,MEDIUM,"Interlude contains C, which is a borrowed chord from G Mixolydian; could also be from Ionian"
+EVT49,SG26,139,METER_CHANGE,7/8,4/4,METER_TRANSITION,HIGH,Interlude shifts back to 4/4 to go into verse 3.
+EVT50,SG26,140,MODULATION,,III,CHROMATIC_MEDIANT,HIGH,"B does not exist as a diatonic chord in a mode of G, is a chromatic mediant of G"
+EVT51,SG26,154,METER_CHANGE,4/4,7/8,METER_TRANSITION,HIGH,Interlude 2 shifts meter into 7/8
+EVT52,SG26,161,METER_CHANGE,7/8,4/4,METER_TRANSITION,HIGH,Last bar of interlude 2 goes into 4/4 for verse 4.
+EVT53,SG26,175,METER_CHANGE,4/4,7/8,METER_TRANSITION,HIGH,Instrumental after verse 4 shifts meter to 7/8
+EVT54,SG26,182,METER_CHANGE,7/8,4/4,METER_TRANSITION,HIGH,Song returns to 4/4 for the guitar solo
+EVT55,SG26,198,METER_CHANGE,4/4,7/8,METER_TRANSITION,HIGH,Guitar solo shifts into 7/8 for three bars
+EVT56,SG26,205,METER_CHANGE,7/8,4/4,METER_TRANSITION,HIGH,After three bars the guitar solor enters 4/4 time to bring meter back for the bridge
+EVT57,SG26,218,MODULATION,G_AEOLIAN,G_LYDIAN,MODAL_INTERCHANGE,HIGH,"G/B, A chords in bridge belong to G Lydian"
+EVT58,SG26,349,METER_CHANGE,4/4,7/8,METER_TRANSITION,HIGH,Guitar solo 2 shifts into 7/8 for three bars
+EVT59,SG26,357,METER_CHANGE,7/8,4/4,METER_TRANSITION,HIGH,Guitar solo 2 shifts into 4/4 for five bars
+EVT60,SG26,373,METER_CHANGE,4/4,7/8,METER_TRANSITION,HIGH,Guitar solo 2 comes back to 7/8 for three bars
+EVT61,SG26,379,METER_CHANGE,7/8,4/4,METER_TRANSITION,HIGH,A last meter shift to 4/4 for the last bar ends the song
+EVT62,SG27,3,MODULATION,G_MIXOLYDIAN,G_PHRYGIAN,MODAL_INTERCHANGE,HIGH,"Dm (v) to G# (bII) in the intro, bII does not exist in the Mixolydian mode so interpreted as borrowed from Phrygian"
+EVT63,SG27,5,MODULATION,G_MIXOLYDIAN,G_IONIAN,MODAL_INTERCHANGE,HIGH,"Where Dm (v) exists in G Mixolydian, the intro progression moves to D (V) from Ab, which exists in G Ionian"
+EVT64,SG27,8,MODULATION,G_MIXOLYDIAN,G_LOCRIAN,MODAL_INTERCHANGE,HIGH,"Intro progression resolves to Db (bV), which does not exist in G Mixolydian and is borrowed from the Locrian mode of G"
+EVT65,SG28,27,MODULATION,B_AEOLIAN,B_IONIAN,MODAL_INTERCHANGE,HIGH,"Song in Bm; F# (V), B (I), and Eadd9/G# (IVadd9) chords belong to the parallel ionian scale"
+EVT66,SG28,88,MODULATION,B_AEOLIAN,B_PHRYGIAN,MODAL_INTERCHANGE,HIGH,"Amadd11 (bvii), C (bII) does not exist in B Aeolian, is borrowed from the parallel phrygian scale"
+EVT67,SG28,93,MODULATION,B_AEOLIAN,B_DORIAN,MODAL_INTERCHANGE,HIGH,"E7/F# (IV7) does not exist in B Aeolian, is borrowed from the parallel dorian scale"
+EVT68,SG28,174,MODULATION,B_AEOLIAN,B_LYDIAN,MODAL_INTERCHANGE,HIGH,"C#7 (II7) does not exist in B Aeolian, is borrowed from the parallel lydian scale"
+EVT69,SG29,0,POLYMETER,4/4,4/4 + 5/8,SIMULTANEOUS_METERS,HIGH,The lead guitar line is in 5/8 while the rest of the band is in 4/4 for the intro and verses
+EVT70,SG30,8,MODULATION,E_AEOLIAN,E_PHRYGIAN,MODAL_INTERCHANGE,MEDIUM,"Assuming the song in E Minor, the song would need to borrow from Phrygian to attain the F (bII) chord; also applies to the C (bVI) in the progression"
+EVT71,SG30,82,MODULATION,E_AEOLIAN,E_LYDIAN,MODAL_INTERCHANGE,MEDIUM,"Assuming the song in E Minor, the chorus would need to borrow F#7 (II7) from Lydian"
+EVT72,SG30,153,MODULATION,E_AEOLIAN,E_MIXOLYDIAN,KEY_CHANGE,MEDIUM,The chords in this section allow for E and E7 alongside the rest of the chords to the song which also fit into the Mixolydian mode
+EVT73,SG30,153,MODULATION,E_MIXOLYDIAN,E_AEOLIAN,MODAL_INTERCHANGE,MEDIUM,"In the new key, G is still used but now it is borrowed from the previous home Aeolian"
+EVT74,SG32,73,MODULATION,A_AEOLIAN,A_IONIAN,MODAL_INTERCHANGE,MEDIUM,"Chorus contains A (I) which is not present in A Aeolian, borrowed from parallel Ionian (could be Lydian or Mixolydian)"
+EVT75,SG34,4,MODULATION,F_IONIAN,F_AEOLIAN,MODAL_INTERCHANGE,MEDIUM,"Song contains Bbm (iv) throughout which does not belong in F Ionian, is borrowed from F Aeolian (could be Phrygian or Locrian)"
+EVT76,SG35,23,METER_CHANGE,4/4,2/4,METER_TRANSITION,HIGH,Verse structure is three bars of 4/4 followed by a bar of 2/4
+EVT77,SG35,70,MODULATION,E_AEOLIAN,E_IONIAN,MODAL_INTERCHANGE,MEDIUM,"Chorus contains A (IV) and B7 (V7) which are not in E Aeolian, borrowed from the parallel Ionian mode"
+EVT78,SG35,72,MODULATION,,,TRITONE_SUBSTITUTION,HIGH,"Chorus ends with C7-B7, where C7 is a tritone substitution for a secondary dominant of B7"
+EVT79,SG35,72,METER_CHANGE,4/4,2/4,METER_TRANSITION,HIGH,"Chorus ends shifting to a bar of 2/4 for the C7, then back to 4/4 for the B7"
+EVT80,SG35,73,METER_CHANGE,2/4,4/4,METER_TRANSITION,HIGH,Continued from last entry
+EVT81,SG36,19,METER_CHANGE,9/8,12/8,METER_TRANSITION,HIGH,"Intro/verse structure is 8 bars of 9/8, a bar of 12/8 then 4 bars of 9/8"
+EVT82,SG36,21,METER_CHANGE,12/8,9/8,METER_TRANSITION,HIGH,Continued from last entry
+EVT83,SG36,22,MODULATION,,V/ii,SECONDARY_DOMINANT,MEDIUM,"G# (VI) does not exist in the Mixolydian mode and is not in a diatonic mode of B, is interpreted as a secondary dominant"
+EVT84,SG36,105,MODULATION,B_MIXOLYDIAN,B_PHRYGIAN,MODAL_INTERCHANGE,HIGH,"Am (bVII) does not exist in the Mixolydian mode of B, is interpreted as borrowed from B Phrygian even if Locrian is also a candidate"
+EVT85,SG37,0,ODD_TIME,10/4,,ODD_METER,HIGH,Song is in 10/4
+EVT86,SG37,3,MODULATION,F_IONIAN,F_AEOLIAN,MODAL_INTERCHANGE,HIGH,Chords Db (bVI) and Eb (bVII) are borrowed from the parallel aeolian mode
+EVT87,SG39,3,MODULATION,D_IONIAN,D_AEOLIAN,MODAL_INTERCHANGE,HIGH,"Bassline contains both the major and minor third in the key of D, the chords being played under the change are D and Dm, supporting the major and minor switching"
+EVT88,SG41,16,MODULATION,F#_IONIAN,F#_AEOLIAN,MODAL_INTERCHANGE,MEDIUM,Chord E6 (bVII) in F# major borrows from Aeolian
+EVT89,SG41,182,MODULATION,F#_IONIAN,F#_LYDIAN,MODAL_INTERCHANGE,MEDIUM,Chord G#6 (II) is borrowed from the Lydian mode of F#
+EVT90,SG42,0,MODULATION,D_IONIAN,D_AEOLIAN,MODAL_INTERCHANGE,MEDIUM,F /D (bIII) in intro is borrowed from D Aeolian; Bb/D (bVI) & Am/D (v) in verse are also borrowed from D Aeolian
+EVT91,SG42,66,MODULATION,D_IONIAN,D_MIXOLYDIAN,MODAL_INTERCHANGE,MEDIUM,D7 (I7) in chorus borrowed from D Mixolydian
+EVT92,SG42,69,MODULATION,D_IONIAN,D_AEOLIAN,MODAL_INTERCHANGE,MEDIUM,"Bbmaj7 (bVImaj7) and Bb6/D are not present in D Ionian, borrowed from Aeolian"
+EVT93,SG42,292,TEMPO_CHANGE,79BPM,91BPM,BPM_CHANGE,HIGH,Outro section that transitions into 'In Limbo' suddenly increases in speed
+EVT94,SG42,302,METER_CHANGE,4/4,2/4,METER_TRANSITION,HIGH,A bar of 2/4 in the outro
+EVT95,SG43,31,MODULATION,C_IONIAN,C_AEOLIAN,MODAL_INTERCHANGE,HIGH,"Chords of Cm (i), Gm (v), Eb (bIII) are not in C Ionian, are borrowed from parallel Aeolian scale"
+EVT96,SG43,31,METER_CHANGE,6/8,4/4,METER_TRANSITION,HIGH,Chorus of song is in 4/4 while verses in 6/8
+EVT97,SG43,53,METER_CHANGE,4/4,6/8,METER_TRANSITION,HIGH,Verse goes back to 6/8
+EVT98,SG43,89,METER_CHANGE,6/8,4/4,METER_TRANSITION,HIGH,Chorus goes back to 4/4
+EVT99,SG43,110,METER_CHANGE,4/4,6/8,METER_TRANSITION,HIGH,Verse goes back to 6/8
+EVT100,SG43,143,METER_CHANGE,6/8,4/4,METER_TRANSITION,HIGH,Outro moves into 4/4
+EVT101,SG45,0,ODD_TIME,5/4,,ODD_METER,HIGH,Song is in 5/4
+EVT102,SG45,10,MODULATION,A_AEOLIAN,A_IONIAN,MODAL_INTERCHANGE,HIGH,"Am shifts to parallel major 7th chord, taking from Ionian; alongside this, the D in the chord progression is also taken from here"
+EVT103,SG45,138,MODULATION,A_AEOLIAN,A_LYDIAN,MODAL_INTERCHANGE,HIGH,"Abm (vii) is borrwed from the parallel Lydian mode, the proceeding C#m (iii) could also be from this mode - though this song has already taken from Ionian as well"
+EVT104,SG46,90,METER_CHANGE,4/4,6/4,METER_TRANSITION,HIGH,Time change for a bar before the second verse
+EVT105,SG46,98,METER_CHANGE,6/4,4/4,METER_TRANSITION,HIGH,Changes back to 4/4
+EVT106,SG46,156,MODULATION,,III,CHROMATIC_MEDIANT,HIGH,"B (III) is not in any diatonic mode of G, is a chromatic mediant"
+EVT107,SG48,2,MODULATION,F#_IONIAN,F#_PHRYGIAN,MODAL_INTERCHANGE,HIGH,"Gmaj7 (bIImaj7), A6 (bIII6), F#m (i) belong to the Phrygian mode of F#"
+EVT108,SG50,0,MODULATION,E_IONIAN,E_LYDIAN,MODAL_INTERCHANGE,HIGH,D#m (vii) is borrowed from the parallel Lydian mode of G; F# (II) in the same progression comes from here too
+EVT109,SG50,1,MODULATION,,III,CHROMATIC_MEDIANT,HIGH,G# in relation to the key of E is a chromatic mediant
+EVT110,SG50,7,MODULATION,E_IONIAN,E_AEOLIAN,MODAL_INTERCHANGE,MEDIUM,Interpreted the B# (v) as borrowed from Aeolian even if other minor modes could apply
+EVT111,SG50,114,MODULATION,,V/ii,SECONDARY_DOMINANT,HIGH,C# in the key of E major is the V/ii secondary dominant
+EVT112,SG51,235,METER_CHANGE,4/4,3/4,METER_TRANSITION,HIGH,Outro contains a bar of 3/4
+EVT113,SG51,236,METER_CHANGE,3/4,4/4,METER_TRANSITION,HIGH,Song swaps back to 4/4 after the 3/4
+EVT114,SG52,10,MODULATION,C_AEOLIAN,C_IONIAN,MODAL_INTERCHANGE,HIGH,Chords Dm/F (ii) and Em (iii) are borrowed from C Ionian
+EVT115,SG52,57,MODULATION,C_AEOLIAN,C_IONIAN,KEY_CHANGE,HIGH,Key shifts to its parallel major for the chorus
+EVT116,SG52,83,MODULATION,C_IONIAN,C_AEOLIAN,KEY_CHANGE,HIGH,Key shifts back to C Aeolian for the verse again
+EVT117,SG52,222,MODULATION,C_AEOLIAN,C_IONIAN,KEY_CHANGE,HIGH,Key shifts to C Ionian for the last chorus
+EVT118,SG53,2,MODULATION,,iii,CHROMATIC_MEDIANT,HIGH,Chord C#m (iii) is a chromatic median in the key of A minor
+EVT119,SG53,14,MODULATION,A_AEOLIAN,A_LYDIAN,MODAL_INTERCHANGE,HIGH,"Chord D (II) is not in the key of A minor, borrwed from the Lydian mode"
+EVT120,SG54,6,MODULATION,B_IONIAN,B_PHRYGIAN,MODAL_INTERCHANGE,MEDIUM,"Chord Bm (i) does not belong to B major, interpreted as borrowed from the parallel Phrygian mode; later Am (bVII) gets borrwed which is from the Phrygian mode"
+EVT121,SG56,0,MODULATION,C#_IONIAN,C#_AEOLIAN,MODAL_INTERCHANGE,MEDIUM,Chords A (bVI) and E (bIII) belong to the parallel minor of C#
+EVT122,SG57,19,MODULATION,A_AEOLIAN,A_HARMONIC_MINOR,MODAL_INTERCHANGE,MEDIUM,"Chord Ammaj7 (Immaj7) not diatonic, interpreted as borrowed from Harmonic Minor"
+EVT123,SG57,45,MODULATION,A_AEOLIAN,A_LOCRIAN,MODAL_INTERCHANGE,MEDIUM,"Chords Cm (biii) and Gm (bvii) do not belong to A Aeolian, both belonging to its parallel Locrian mode"
+EVT124,SG57,62,MODULATION,A_AEOLIAN,A_DORIAN,MODAL_INTERCHANGE,MEDIUM,Chord Gbdim (bvidim) only belongs to A Dorian
+EVT125,SG57,105,METER_CHANGE,4/4,10/4,METER_TRANSITION,HIGH,Chorus moves into 10/4 time
+EVT126,SG57,106,MODULATION,A_AEOLIAN,A_IONIAN,MODAL_INTERCHANGE,HIGH,"E (V) and E7 (V7) in the chorus do not belong to A Aeolian, are borrowed from A Ionian"
+EVT127,SG57,136,METER_CHANGE,10/4,4/4,METER_TRANSITION,HIGH,"One chorus ends, the song goes back to 4/4 time"
+EVT128,SG57,183,METER_CHANGE,4/4,10/4,METER_TRANSITION,HIGH,Song goes back into 10/4 for final chorus
+EVT129,SG58,14,ODD_TIME,7/8,,ODD_METER,HIGH,First half of the song is in 7/8
+EVT130,SG58,17,MODULATION,F_AEOLIAN,F_IONIAN,MODAL_INTERCHANGE,HIGH,"Cadd4 (Vadd4) is not a part of F Aeolian, interpreted as borrowed from Ionian; Gm later gets used which can be from here"
+EVT131,SG58,42,MODULATION,F_AEOLIAN,F_MIXOLYDIAN,MODAL_INTERCHANGE,HIGH,"F7/Eb (I7) is not a part of F Aeolian, interpreted as borrowed from Mixolydian"
+EVT132,SG58,45,MODULATION,,V/ii,SECONDARY_DOMINANT,HIGH,"D7 (VI7) is not a part of F Aeolian, resolves to Gm so interpreted as a secondary dominant (V7/ii)"
+EVT133,SG58,78,METER_CHANGE,7/8,9/8,METER_TRANSITION,HIGH,Bar of 9/8 in between intro and bridge
+EVT134,SG58,81,METER_CHANGE,9/8,4/4,METER_TRANSITION,HIGH,Bridge is in 4/4
+EVT135,SG59,23,MODULATION,F_AEOLIAN,F_LOCRIAN,MODAL_INTERCHANGE,HIGH,"Bb5susb2 (iv5susb2) is not present in F Aeolian, borrowed from F Locrian"
+EVT136,SG59,177,MODULATION,F_AEOLIAN,F_IONIAN,MODAL_INTERCHANGE,MEDIUM,"D octave is not in the F Aeolian scale, interpreted as borrowed from F Ionian"
+EVT137,SG60,0,MODULATION,A_AEOLIAN,A_IONIAN,MODAL_INTERCHANGE,HIGH,"Amaj7 (Imaj7) is not in A Aeolian, borrowed from A Ionian"
+EVT138,SG60,0,ODD_TIME,7/4,,ODD_METER,HIGH,Song starts with a bar of 7/4
+EVT139,SG60,7,METER_CHANGE,7/4,2/4,METER_TRANSITION,HIGH,The bar of 7/4 is followed up by a bar of 2/4
+EVT140,SG60,9,METER_CHANGE,2/4,7/4,METER_TRANSITION,HIGH,The 2/4 bar is followed by a bar of 7/4
+EVT141,SG60,17,METER_CHANGE,7/4,6/4,METER_TRANSITION,HIGH,The 7/4 bar is followed by a bar of 6/4
+EVT142,SG60,24,METER_CHANGE,6/4,2/4,METER_TRANSITION,HIGH,The 6/4 bar is followed by a bar of 2/4
+EVT143,SG60,26,METER_CHANGE,2/4,6/4,METER_TRANSITION,HIGH,The 2/4 bar is followed by a bar of 6/4
+EVT144,SG60,32,METER_CHANGE,6/4,5/4,METER_TRANSITION,HIGH,The 6/4 bar is followed by a bar of 5/4
+EVT145,SG60,38,METER_CHANGE,5/4,2/4,METER_TRANSITION,HIGH,The 5/4 bar is followed by a bar of 2/4
+EVT146,SG60,40,METER_CHANGE,2/4,5/4,METER_TRANSITION,HIGH,The 2/4 bar is followed by a bar of 5/4
+EVT147,SG60,45,METER_CHANGE,5/4,4/4,METER_TRANSITION,HIGH,The song shifts into 4/4
+EVT148,SG60,78,METER_CHANGE,4/4,5/4,METER_TRANSITION,HIGH,A bar of 5/4 comes in
+EVT149,SG60,81,METER_CHANGE,5/4,4/4,METER_TRANSITION,HIGH,Song returns to 4/4
+EVT150,SG60,115,METER_CHANGE,4/4,5/4,METER_TRANSITION,HIGH,Song enters 5/4 for a few bars before the second verse
+EVT151,SG60,136,METER_CHANGE,5/4,4/4,METER_TRANSITION,HIGH,Verse starts off in 4/4
+EVT152,SG60,150,METER_CHANGE,4/4,5/4,METER_TRANSITION,HIGH,A bar of 5/4 comes in
+EVT153,SG60,154,METER_CHANGE,5/4,4/4,METER_TRANSITION,HIGH,Verse continues in 4/4
+EVT154,SG60,161,METER_CHANGE,4/4,3/4,METER_TRANSITION,HIGH,Bar of 3/4 enters
+EVT155,SG60,167,METER_CHANGE,3/4,4/4,METER_TRANSITION,HIGH,Bar of 4/4
+EVT156,SG60,170,METER_CHANGE,4/4,3/4,METER_TRANSITION,HIGH,Bar of 3/4
+EVT157,SG60,174,METER_CHANGE,3/4,4/4,METER_TRANSITION,HIGH,Bar of 4/4
+EVT158,SG60,179,METER_CHANGE,4/4,5/4,METER_TRANSITION,HIGH,Bar of 5/4
+EVT159,SG60,184,METER_CHANGE,5/4,4/4,METER_TRANSITION,HIGH,Two bars of 4/4
+EVT160,SG60,192,METER_CHANGE,4/4,5/4,METER_TRANSITION,HIGH,Bar of 5/4
+EVT161,SG60,198,METER_CHANGE,5/4,4/4,METER_TRANSITION,HIGH,Two bars of 4/4
+EVT162,SG60,206,METER_CHANGE,4/4,5/4,METER_TRANSITION,HIGH,Bar of 5/4
+EVT163,SG60,212,METER_CHANGE,5/4,2/4,METER_TRANSITION,HIGH,Bar of 2/4
+EVT164,SG60,214,METER_CHANGE,2/4,5/4,METER_TRANSITION,HIGH,Song ends in 5/4
+EVT165,SG60,214,MODULATION,A_AEOLIAN,G#_LYDIAN,KEY_CHANGE,MEDIUM,"After E7, song shifts to G# Lydian"
+EVT166,SG60,219,MODULATION,G#_LYDIAN,C_IONIAN,KEY_CHANGE,MEDIUM,"After G#maj7, the song shifts to C Ionian for the Cmaj7"
+EVT167,SG60,223,MODULATION,C_IONIAN,E_IONIAN,KEY_CHANGE,MEDIUM,"After Cmaj7, the song shifts to E Ionian for the Emaj7"
+EVT168,SG60,224,MODULATION,E_IONIAN,G#_LYDIAN,KEY_CHANGE,MEDIUM,"After Emaj7, the song shifts to G# Lydian for the G#maj7"
+EVT169,SG60,230,MODULATION,G#_LYDIAN,C_IONIAN,KEY_CHANGE,MEDIUM,"After G#maj7, the song shifts to C Ionian for the Cmaj7"
+EVT170,SG60,233,MODULATION,C_IONIAN,E_IONIAN,KEY_CHANGE,MEDIUM,"After Cmaj7, the song shifts to E Ionian for the Emaj7"
+EVT171,SG60,235,MODULATION,E_IONIAN,G#_LYDIAN,KEY_CHANGE,MEDIUM,"After Emaj7, the song shifts to G# Lydian for the final G#maj7"
+EVT172,SG61,2,MODULATION,E_IONIAN,E_PHRYGIAN,MODAL_INTERCHANGE,MEDIUM,"Fmaj7 (bIImaj7) is not in E Ionian, interpreted as borrowed from E Phrygian"
+EVT173,SG62,0,ODD_TIME,10/8,,ODD_METER,HIGH,Song is in 10/8
+EVT174,SG62,2,MODULATION,G_MIXOLYDIAN,G_AEOLIAN,MODAL_INTERCHANGE,MEDIUM,"Gm (i) is not present in G Mixolydian, interpreted at borrowed from G Aeolian"
+EVT175,SG63,12,METER_CHANGE,4/4,5/4,METER_TRANSITION,HIGH,Bar of 5/4 in the outro
+EVT176,SG63,15,METER_CHANGE,5/4,4/4,METER_TRANSITION,HIGH,Leaving the solitary bar of 5/4
+EVT177,SG63,63,METER_CHANGE,4/4,2/4,METER_TRANSITION,HIGH,Bar of 2/4 in the first verse
+EVT178,SG63,64,METER_CHANGE,2/4,4/4,METER_TRANSITION,HIGH,Leaving the solitary bar of 2/4
+EVT179,SG64,3,MODULATION,D#_AEOLIAN,D#_LYDIAN,MODAL_INTERCHANGE,MEDIUM,"Chords Bb and F used in intro are not in D# Aeolian, are borrowed from the Lydian mode"
+EVT180,SG64,93,MODULATION,D#_AEOLIAN,D#_LOCRIAN,MODAL_INTERCHANGE,MEDIUM,Chord A does not exist in any other diatonic mode of D# besides Locrian
+EVT181,SG64,135,MODULATION,,V/ii,SECONDARY_DOMINANT,MEDIUM,C is a secondary dominant (V/ii) of the key of D#m
+EVT182,SG66,182,MODULATION,B_AEOLIAN,B_PHRYGIAN,MODAL_INTERCHANGE,HIGH,"D7sus4 makes the (IV) contain a b7, which is incompatible with B Aeolian, so is thought to be borrowed from B Phrygian"
+EVT183,SG66,206,MODULATION,B_AEOLIAN,B_LYDIAN,MODAL_INTERCHANGE,MEDIUM,"F natural appearing in the solo, this note could be borrowed from B Lydian or B Locrian"
+EVT184,SG67,4,MODULATION,G#_IONIAN,G#_PHRYGIAN,MODAL_INTERCHANGE,HIGH,"C#m (iv)  and Amaj7 (bIImaj7) are not in the G# Ionian scale, are borrowed from the parallel Phrygian; F#m (bvii) and E (bVI) come in later to support this scale"
+EVT185,SG70,23,MODULATION,,V/iii,SECONDARY_DOMINANT,MEDIUM,B7omit1 (V/iii) is used to resolve to Em (iii)
+EVT186,SG70,68,MODULATION,C_IONIAN,D_IONIAN,KEY_CHANGE,MEDIUM,Given context in EVT183-187
+EVT187,SG70,68,MODULATION,D_IONIAN,D_AEOLIAN,MODAL_INTERCHANGE,MEDIUM,Gm6 (iv) is borrowed from D Aeolian
+EVT188,SG70,70,MODULATION,D_IONIAN,D_MELODIC_MINOR,MODAL_INTERCHANGE,MEDIUM,Aaug (V+) is borrowed from D Melodic Minor
+EVT189,SG70,79,MODULATION,D_IONIAN,C_IONIAN,KEY_CHANGE,MEDIUM,Back into verse from the interlude
+EVT190,SG70,142,MODULATION,C_IONIAN,D_IONIAN,KEY_CHANGE,MEDIUM,"Song shifts into D Major, is justified by EVT186-187 making the most sense in this key, along with the song shifting into chords that signal key change"
+EVT191,SG70,143,MODULATION,D_IONIAN,D_AEOLIAN,MODAL_INTERCHANGE,MEDIUM,Am/G(v) not in D Ionian and borrowed from D Aeolian
+EVT192,SG70,145,MODULATION,,V/iii,SECONDARY_DOMINANT,HIGH,"F# is a secondary dominant (v/iii) in D Major leading to Bm (iii), which it resolves to"
+EVT193,SG71,5,MODULATION,D_AEOLIAN,D_PHRYGIAN,MODAL_INTERCHANGE,HIGH,Eb/G as a (bII) chord that does not exist in D Aeolian is borrowed from D Phrygian
+EVT194,SG71,12,MODULATION,D_AEOLIAN,D_IONIAN,MODAL_INTERCHANGE,HIGH,"A (V) comes from the Ionian mode, is justified by further use in the chorus with D/F# (I), G (IV), and F#m (iii)"
+EVT195,SG71,62,MODULATION,D_AEOLIAN,D_IONIAN,KEY_CHANGE,HIGH,Chorus goes into D Ionian with a I-IV-iii progression
+EVT196,SG71,83,MODULATION,D_IONIAN,D_AEOLIAN,KEY_CHANGE,HIGH,Song enters D Aeolian for the interlude and last verse
+EVT197,SG71,117,MODULATION,D_AEOLIAN,D_HARMONIC_MINOR,MODAL_INTERCHANGE,MEDIUM,"F+ (bIII+) is not in D Aeolian, but is present in D Harmonic Minor"
+EVT198,SG71,150,MODULATION,D_AEOLIAN,D_IONIAN,KEY_CHANGE,HIGH,Chorus goes into D Ionian with a I-IV-iii progression
+EVT199,SG72,0,ODD_TIME,5/4,,ODD_METER,HIGH,Song is in 5/4
+EVT200,SG72,42,MODULATION,G#_AEOLIAN,G#_IONIAN,MODAL_INTERCHANGE,MEDIUM,"C# (IV) is not present in G# Aeolian, interpreted as borrowed from G# Ionian; supported by the use of Cm (iii) later in the song"
+EVT201,SG73,62,MODULATION,D_MIXOLYDIAN,D_AEOLIAN,KEY_CHANGE,MEDIUM,Key change into interlude shifts to D Aeolian
+EVT202,SG73,80,MODULATION,D_AEOLIAN,D_MIXOLYDIAN,KEY_CHANGE,MEDIUM,Song goes back into D Mixolydian for second verse
+EVT203,SG73,120,MODULATION,D_MIXOLYDIAN,D_AEOLIAN,KEY_CHANGE,MEDIUM,Song after second chorus goes into D Aeolian
+EVT204,SG74,78,MODULATION,,III,CHROMATIC_MEDIANT,MEDIUM,G# (iii) in the key of G major is a chromatic mediant
+EVT205,SG75,7,POLYMETER,4/4,4/4 + 3/8,SIMULTANEOUS_METERS,HIGH,Lead guitar enters in 3/8 against a 4/4 drum beat
+EVT206,SG75,25,POLYMETER,4/4 + 3/8,4/4 + 3/8 + 5/8,SIMULTANEOUS_METERS,HIGH,Another guitar enters playing 5/8 arpeggios against the other instruments
+EVT207,SG76,164,MODULATION,C_IONIAN,C_LYDIAN,MODAL_INTERCHANGE,HIGH,"Outro introduces a D6 chord (II6) which is not in C Ionian, can be interpreted as borrowing from Lydian"
+EVT208,SG77,7,METER_CHANGE,4/4,3/4,METER_TRANSITION,HIGH,"Song goes into 3/4 for 3 bars after two of 4/4, then back to 4/4 for three after"
+EVT209,SG77,11,MODULATION,B_AEOLIAN,B_IONIAN,MODAL_INTERCHANGE,MEDIUM,"B/F# (I) does not exist in B Aeolian, is borrowed from parallel Ionian mode"
+EVT210,SG77,11,METER_CHANGE,3/4,4/4,METER_TRANSITION,HIGH,End of the three bars of 3/4 in verse measure
+EVT211,SG77,23,MODULATION,B_AEOLIAN,G_MIXOLYDIAN,KEY_CHANGE,HIGH,"In this section, G is home and contains its 7th in the home melody"
+EVT212,SG77,23,MODULATION,G_MIXOLYDIAN,G_DORIAN,MODAL_INTERCHANGE,HIGH,"C7 (IV7) does not exist in G Mixolydian, exists in G Dorian"
+EVT213,SG77,26,MODULATION,G_MIXOLYDIAN,G_LOCRIAN,MODAL_INTERCHANGE,HIGH,"Ab - Db (bII - bV) does not exist in G Mixolydian, is in G Locrian"
+EVT214,SG77,31,MODULATION,G_MIXOLYDIAN,G_IONIAN_AUGMENTED_5TH,MODAL_INTERCHANGE,HIGH,"G+ does not exist in any diatonic mode of G, but exists in the mode of harmonic minor: ionian augmented 5th"
+EVT215,SG77,39,MODULATION,G_MIXOLYDIAN,B_AEOLIAN,KEY_CHANGE,HIGH,Exiting chorus back to verse 2
+EVT216,SG77,59,MODULATION,B_AEOLIAN,G_MIXOLYDIAN,KEY_CHANGE,HIGH,Verse 2 transitions into chorus
+EVT217,SG77,85,MODULATION,G_MIXOLYDIAN,F_IONIAN,KEY_CHANGE,HIGH,F is home in this section after chorus 2 with a IV - I - iii - V progression
+EVT218,SG77,90,MODULATION,F_IONIAN,F_LYDIAN,MODAL_INTERCHANGE,HIGH,"G (II) is not in F Ionian, is borrowed from Lydian"
+EVT219,SG78,85,MODULATION,G_IONIAN,G_LYDIAN,MODAL_INTERCHANGE,HIGH,"A (II) is not in G Ionian, borrowed from Lydian"
+EVT220,SG78,142,MODULATION,,,CHROMATIC_ANCHOR,HIGH,Abm (bii) is a chromatic anchor to G (I) in G Ionian
+EVT221,SG78,157,MODULATION,,III,CHROMATIC_MEDIANT,HIGH,B/D# (III) is a chromatic mediant of G
+EVT222,SG79,85,MODULATION,F_IONIAN,F_MIXOLYDIAN,MODAL_INTERCHANGE,HIGH,"Bbsus4 (IVsus4) not in the Ionian mode of F, but the Mixolydian one in the chorus"
+EVT223,SG80,3,MODULATION,B_AEOLIAN,B_LYDIAN,MODAL_INTERCHANGE,HIGH,"Bbm (vii) does not exist in Aeolian, is borrowed from B Lydian"
+EVT224,SG83,127,MODULATION,F_IONIAN,F_AEOLIAN,MODAL_INTERCHANGE,MEDIUM,"Fm (i) does not exist in F Ionian, interpreted as from F Aeolian"
+EVT225,SG84,3,MODULATION,A_AEOLIAN,A_IONIAN,MODAL_INTERCHANGE,MEDIUM,"F#5 (VI5) and later F#m does not come from the A Aeolian scale, but fits inside the parallel Ionian mode; use of D (IV) in the chorus and Bm (ii) in the verse support this interpretation"
+EVT226,SG84,4,MODULATION,A_AEOLIAN,A_PHRYGIAN,MODAL_INTERCHANGE,MEDIUM,"Bb5 (bII5) does not exist in the A Aeolian scale or A Ionian scale, but fits in the A Phrygian scale"
+EVT227,SG84,143,MODULATION,A_AEOLIAN,A_LOCRIAN,MODAL_INTERCHANGE,HIGH,"Ebmaj7 (bVmaj7) does not exist in the A Aeolian scale, but the only diatonic scale it fits into is of A Aeolian"
+EVT228,SG86,0,POLYMETER,4/4,4/4 + 5/8,SIMULTANEOUS_METERS,HIGH,Clapping in 5/8 overlayed on the 4/4 instrumental
+EVT229,SG87,220,METER_CHANGE,4/4,5/4,METER_TRANSITION,HIGH,"During outro, piano goes into 5/4 for some bars"
+EVT230,SG87,220,MODULATION,D_AEOLIAN,D_MIXOLYDIAN,MODAL_INTERCHANGE,HIGH,"D7 (I7) and Bm (vi) used in outro belong to D Mixolydian and not the home mode of the song, D Aeolian"
+EVT231,SG87,232,METER_CHANGE,5/4,4/4,METER_TRANSITION,HIGH,Exiting bars of 5/4 in piano
+EVT232,SG88,162,MODULATION,D_IONIAN,D_DORIAN,MODAL_INTERCHANGE,HIGH,"F (bIII) and C (bVII) not present in D Ionian, shifts to D Dorian to borrow chords from that parallel mode"
+EVT233,SG89,230,MODULATION,Bb_MIXOLYDIAN,Bb_IONIAN,MODAL_INTERCHANGE,MEDIUM,"Bbmaj7 (Imaj7) does not appear in Bb Mixolydian, interpreted as borrowed from parallel Ionian even if Lydian is an option"
+EVT234,SG91,63,MODULATION,A_AEOLIAN,A_PHRYGIAN,MODAL_INTERCHANGE,HIGH,"Bbmaj9 (bII) and Gm (bvii) are not present in A Aeolian, are borrowed from the parallel Phrygian mode"
+EVT235,SG91,137,MODULATION,A_AEOLIAN,A_IONIAN,MODAL_INTERCHANGE,HIGH,"In interlude Dmaj9 (IV) and Bm (ii) are present but not in A Aeolian, borrowed from the parallel mode of A Ionian"
+EVT236,SG92,19,MODULATION,D_PHRYGIAN,D_IONIAN,MODAL_INTERCHANGE,MEDIUM,"D (I) is not present in D Phrygian, interpreted as borrowed from D Ionian"
+EVT237,SG93,0,ODD_TIME,7/4,,ODD_METER,HIGH,Song is in 7/4
+EVT238,SG93,136,MODULATION,G_MIXOLYDIAN,G_AEOLIAN,MODAL_INTERCHANGE,MEDIUM,"Bridge contains notes of A, Bb, C, D, Eb, F - shifts into G Aeolian for the bridge leaving G Mixolydian"
+EVT239,SG94,9,MODULATION,B_DORIAN,B_IONIAN,MODAL_INTERCHANGE,MEDIUM,Song routinely borrows the natural 7th degree from B Ionian despite the song mostly containing B Dorian notes
+EVT240,SG95,83,MODULATION,C_AEOLIAN,C_PHRYGIAN,MODAL_INTERCHANGE,MEDIUM,"Bbm (bvii) chord shows up in C Aeolian, not diatonic and interpreted as borrowed from C Phrygian"
+EVT241,SG95,118,MODULATION,,,CHROMATIC_ANCHOR,LOW,"B (VII) is not present in C Aeolian, and not diatonic in any mode either, Cm and B share a note of Eb, the other notes in each chord being a half step away from the next chord"
+EVT242,SG96,116,MODULATION,E_IONIAN,E_AEOLIAN,KEY_CHANGE,HIGH,Gmaj7 (bIII) is not in E Ionian; other chords of B and E lacking tonality with Gmaj7 as the only chord with a third moves home to G
+EVT243,SG96,175,MODULATION,E_AEOLIAN,E_IONIAN,KEY_CHANGE,HIGH,"Leaving the bridge to go back to the second verse, in the original key of the song"
+EVT244,SG97,35,MODULATION,C_AEOLIAN,C_IONIAN,MODAL_INTERCHANGE,HIGH,Song in C minor borrows chords F and C from the parallel Ionian mode
+EVT245,SG97,197,METER_CHANGE,4/4,2/4,METER_TRANSITION,HIGH,A bar of 2/4 in the chorus
+EVT246,SG97,198,MODULATION,C_AEOLIAN,C_LOCRIAN,MODAL_INTERCHANGE,HIGH,"F# (bV) is only present in C Locrian, at least pertaining to diatonic modes of C"
+EVT247,SG97,199,METER_CHANGE,2/4,4/4,METER_TRANSITION,HIGH,Exiting bar of 2/4
+EVT248,SG97,204,MODULATION,,V/ii,SECONDARY_DOMINANT,MEDIUM,A (VI) is a secondary dominant (v/ii) in the key of C
+EVT249,SG97,209,MODULATION,C_AEOLIAN,C_LYDIAN,MODAL_INTERCHANGE,HIGH,"Bm (vii) not diatonic to C Aeolian or Ionian, is diatonic to the parallel Lydian mode"
+EVT250,SG98,6,MODULATION,G#_AEOLIAN,G#_IONIAN,MODAL_INTERCHANGE,HIGH,"D# is not diatonic to G# Aeolian, is borrowed from G# Ionian; same with the chords Cm"
+EVT251,SG98,16,MODULATION,G#_AEOLIAN,G#_PHRYGIAN,MODAL_INTERCHANGE,HIGH,A (bII) is borrwed from the parallel Phyrigian mode of G#
+EVT252,SG98,124,MODULATION,G#_AEOLIAN,G#_MIXOLYDIAN,MODAL_INTERCHANGE,MEDIUM,"G#7 (I7) chord is outside of G# Aeolian, but can be borrowed from G# Mixolydian"
+EVT253,SG99,13,MODULATION,G#_AEOLIAN,G#_IONIAN,MODAL_INTERCHANGE,HIGH,"Chords C# (IV) and D# (V) are not in G# Aeolian, but are borrowed from G# Ionian"
+EVT254,SG100,28,MODULATION,C_IONIAN,C_AEOLIAN,MODAL_INTERCHANGE,MEDIUM,"Abmaj7 (bVImaj7) is not in C Ionian, interpreted as borrowed from the parallel Aeolian mode"
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,Notes on Present Tense
+,,,,,,,,Intro - G#m - C#m - D# - Cm - B - E - A - F#m - B
+,,,,,,,,Verse - G#m - C#m - G#m - C#m - E - D#m - E - D#m - G#m - C#m - G#m - C#m - E - D#m - E - D#m - E - F#sus2
+,,,,,,,,Verse 2 - G#m - C#m - G#m - C#m - E - D#m - E - G#7 - E - D#m - E - F#sus2
+,,,,,,,,Verse 3 - G#m - C#m - G#m - C#m - E - D#m - E - G#7 - E - F#sus2
+,,,,,,,,End of Verse 3 - G#m - G#m - B - B - E - C# - C#7sus2 - G#m - B - B - E - C# 
+,,,,,,,,Bridge - G#m - C#m - D# - Cm - B - E - A - F#m - B
+,,,,,,,,Chorus - G#m - G#m - B - B - E - C# - C#7sus2 - C#7sus2 - B - B - E - C#
+,,,,,,,,Outro - G#m - C#m - G#m - C#m - G#m - C#m - G#m - C#m
+,,,,,,,,
+,,,,,,,,"Non diatonic to G# Minor  - D# (V), Cm (iii), A (bII), G#7 (I7), C# (IV)"
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,With G# Minor as home:
+,,,,,,,,i - iv - V - iii - bIII - bVI - bII 

@@ -1,0 +1,19 @@
+﻿EVT106,SG46,156,MODULATION,NULL,III,CHROMATIC_MEDIANT,HIGH,"B (III) is not in any diatonic mode of G, is a chromatic mediant"
+EVT109,SG50,1,MODULATION,NULL,III,CHROMATIC_MEDIANT,HIGH,G# in relation to the key of E is a chromatic mediant
+EVT111,SG50,114,MODULATION,NULL,V/ii,SECONDARY_DOMINANT,HIGH,C# in the key of E major is the V/ii secondary dominant
+EVT118,SG53,2,MODULATION,NULL,iii,CHROMATIC_MEDIANT,HIGH,Chord C#m (iii) is a chromatic median in the key of A minor
+EVT132,SG58,45,MODULATION,NULL,V/ii,SECONDARY_DOMINANT,HIGH,"D7 (VI7) is not a part of F Aeolian, resolves to Gm so interpreted as a secondary dominant (V7/ii)"
+EVT181,SG64,135,MODULATION,NULL,V/ii,SECONDARY_DOMINANT,MEDIUM,C is a secondary dominant (V/ii) of the key of D#m
+EVT185,SG70,23,MODULATION,NULL,V/iii,SECONDARY_DOMINANT,MEDIUM,B7omit1 (V/iii) is used to resolve to Em (iii)
+EVT192,SG70,145,MODULATION,NULL,V/iii,SECONDARY_DOMINANT,HIGH,"F# is a secondary dominant (v/iii) in D Major leading to Bm (iii), which it resolves to"
+EVT204,SG74,78,MODULATION,NULL,III,CHROMATIC_MEDIANT,MEDIUM,G# (iii) in the key of G major is a chromatic mediant
+EVT220,SG78,142,MODULATION,NULL,NULL,CHROMATIC_ANCHOR,HIGH,Abm (bii) is a chromatic anchor to G (I) in G Ionian
+EVT221,SG78,157,MODULATION,NULL,III,CHROMATIC_MEDIANT,HIGH,B/D# (III) is a chromatic mediant of G
+EVT241,SG95,118,MODULATION,NULL,NULL,CHROMATIC_ANCHOR,LOW,"B (VII) is not present in C Aeolian, and not diatonic in any mode either, Cm and B share a note of Eb, the other notes in each chord being a half step away from the next chord"
+EVT248,SG97,204,MODULATION,NULL,V/ii,SECONDARY_DOMINANT,MEDIUM,A (VI) is a secondary dominant (v/ii) in the key of C
+EVT30,SG19,47,MODULATION,NULL,NULL,TRITONE_SUBSTITUTION,MEDIUM,"Gb7 in chorus could be secondary dominant of B but resolving to the IVmaj7 gives a fair reason to be a tritone sub, Gb7 does not exist in any parallel mode of C"
+EVT4,SG2,5,MODULATION,NULL,III,CHROMATIC_MEDIANT,HIGH,"G to B is a I to III movement, which is not explainable by modal interchange but is a chromatic mediant instead"
+EVT45,SG26,54,MODULATION,NULL,V/ii,SECONDARY_DOMINANT,MEDIUM,"E7 in refrain and bridge does not belong to a diatonic mode of G, but can be shown as a V7/ii"
+EVT50,SG26,140,MODULATION,NULL,III,CHROMATIC_MEDIANT,HIGH,"B does not exist as a diatonic chord in a mode of G, is a chromatic mediant of G"
+EVT78,SG35,72,MODULATION,NULL,NULL,TRITONE_SUBSTITUTION,HIGH,"Chorus ends with C7-B7, where C7 is a tritone substitution for a secondary dominant of B7"
+EVT83,SG36,22,MODULATION,NULL,V/ii,SECONDARY_DOMINANT,MEDIUM,"G# (VI) does not exist in the Mixolydian mode and is not in a diatonic mode of B, is interpreted as a secondary dominant"

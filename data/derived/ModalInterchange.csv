@@ -1,0 +1,115 @@
+﻿EVT10,SG7,43,MODULATION,A_IONIAN,A_PHRYGIAN,IONIAN,PHRYGIAN,HIGH,"Chorus progression goes IV-iii-bIII-ii-bII-bVII; the bIII, bII, bVII all best fit into the Phrygian mode of A"
+EVT102,SG45,10,MODULATION,A_AEOLIAN,A_IONIAN,AEOLIAN,IONIAN,HIGH,"Am shifts to parallel major 7th chord, taking from Ionian; alongside this, the D in the chord progression is also taken from here"
+EVT103,SG45,138,MODULATION,A_AEOLIAN,A_LYDIAN,AEOLIAN,LYDIAN,HIGH,"Abm (vii) is borrwed from the parallel Lydian mode, the proceeding C#m (iii) could also be from this mode - though this song has already taken from Ionian as well"
+EVT107,SG48,2,MODULATION,F#_IONIAN,F#_PHRYGIAN,IONIAN,PHRYGIAN,HIGH,"Gmaj7 (bIImaj7), A6 (bIII6), F#m (i) belong to the Phrygian mode of F#"
+EVT108,SG50,0,MODULATION,E_IONIAN,E_LYDIAN,IONIAN,LYDIAN,HIGH,D#m (vii) is borrowed from the parallel Lydian mode of G; F# (II) in the same progression comes from here too
+EVT110,SG50,7,MODULATION,E_IONIAN,E_AEOLIAN,IONIAN,AEOLIAN,MEDIUM,Interpreted the B# (v) as borrowed from Aeolian even if other minor modes could apply
+EVT114,SG52,10,MODULATION,C_AEOLIAN,C_IONIAN,AEOLIAN,IONIAN,HIGH,Chords Dm/F (ii) and Em (iii) are borrowed from C Ionian
+EVT119,SG53,14,MODULATION,A_AEOLIAN,A_LYDIAN,AEOLIAN,LYDIAN,HIGH,"Chord D (II) is not in the key of A minor, borrwed from the Lydian mode"
+EVT120,SG54,6,MODULATION,B_IONIAN,B_PHRYGIAN,IONIAN,PHRYGIAN,MEDIUM,"Chord Bm (i) does not belong to B major, interpreted as borrowed from the parallel Phrygian mode; later Am (bVII) gets borrwed which is from the Phrygian mode"
+EVT121,SG56,0,MODULATION,C#_IONIAN,C#_AEOLIAN,IONIAN,AEOLIAN,MEDIUM,Chords A (bVI) and E (bIII) belong to the parallel minor of C#
+EVT122,SG57,19,MODULATION,A_AEOLIAN,A_HARMONIC_MINOR,AEOLIAN,HARMONIC_MINOR,MEDIUM,"Chord Ammaj7 (Immaj7) not diatonic, interpreted as borrowed from Harmonic Minor"
+EVT123,SG57,45,MODULATION,A_AEOLIAN,A_LOCRIAN,AEOLIAN,LOCRIAN,MEDIUM,"Chords Cm (biii) and Gm (bvii) do not belong to A Aeolian, both belonging to its parallel Locrian mode"
+EVT124,SG57,62,MODULATION,A_AEOLIAN,A_DORIAN,AEOLIAN,DORIAN,MEDIUM,Chord Gbdim (bvidim) only belongs to A Dorian
+EVT126,SG57,106,MODULATION,A_AEOLIAN,A_IONIAN,AEOLIAN,IONIAN,HIGH,"E (V) and E7 (V7) in the chorus do not belong to A Aeolian, are borrowed from A Ionian"
+EVT13,SG8,35,MODULATION,G_IONIAN,G_LYDIAN,IONIAN,LYDIAN,HIGH,A7 chord in the prechrous does not exist in G Ionian and is interpreted as borrowed from G Lydian
+EVT130,SG58,17,MODULATION,F_AEOLIAN,F_IONIAN,AEOLIAN,IONIAN,HIGH,"Cadd4 (Vadd4) is not a part of F Aeolian, interpreted as borrowed from Ionian; Gm later gets used which can be from here"
+EVT131,SG58,42,MODULATION,F_AEOLIAN,F_MIXOLYDIAN,AEOLIAN,MIXOLYDIAN,HIGH,"F7/Eb (I7) is not a part of F Aeolian, interpreted as borrowed from Mixolydian"
+EVT135,SG59,23,MODULATION,F_AEOLIAN,F_LOCRIAN,AEOLIAN,LOCRIAN,HIGH,"Bb5susb2 (iv5susb2) is not present in F Aeolian, borrowed from F Locrian"
+EVT136,SG59,177,MODULATION,F_AEOLIAN,F_IONIAN,AEOLIAN,IONIAN,MEDIUM,"D octave is not in the F Aeolian scale, interpreted as borrowed from F Ionian"
+EVT137,SG60,0,MODULATION,A_AEOLIAN,A_IONIAN,AEOLIAN,IONIAN,HIGH,"Amaj7 (Imaj7) is not in A Aeolian, borrowed from A Ionian"
+EVT14,SG8,38,MODULATION,G_IONIAN,G_AEOLIAN,IONIAN,AEOLIAN,MEDIUM,"Cm chord, the minor iv in the prechorus does not exist in G Ionian and is interpreted as borrowed from G Aeolian; Phrygian or Locrian are also possible"
+EVT15,SG10,23,MODULATION,G_IONIAN,G_LYDIAN,IONIAN,LYDIAN,MEDIUM,"A7 (bVII) chord in verse progression belongs to G Lydian, not G Ionian where the rest of the chords are; could be interpreted as D Ionian borrowing C from Mixolydian"
+EVT16,SG12,84,MODULATION,D_IONIAN,D_MIXOLYDIAN,IONIAN,MIXOLYDIAN,HIGH,"Cmaj7 (bVIImaj7) chord in the interlude belongs to D Mixolydian, not D Ionian which is the primary key of the song"
+EVT17,SG13,15,MODULATION,E_IONIAN,E_AEOLIAN,IONIAN,AEOLIAN,HIGH,"Intro/outro progression is I-IV-v-iv, verse progression uses measures of Vsus4-V-v and IV-Ivadd#1-IV; the non-Ionian chords (v, iv) belong to Aeolian"
+EVT172,SG61,2,MODULATION,E_IONIAN,E_PHRYGIAN,IONIAN,PHRYGIAN,MEDIUM,"Fmaj7 (bIImaj7) is not in E Ionian, interpreted as borrowed from E Phrygian"
+EVT174,SG62,2,MODULATION,G_MIXOLYDIAN,G_AEOLIAN,MIXOLYDIAN,AEOLIAN,MEDIUM,"Gm (i) is not present in G Mixolydian, interpreted at borrowed from G Aeolian"
+EVT179,SG64,3,MODULATION,D#_AEOLIAN,D#_LYDIAN,AEOLIAN,LYDIAN,MEDIUM,"Chords Bb and F used in intro are not in D# Aeolian, are borrowed from the Lydian mode"
+EVT18,SG13,90,MODULATION,E_IONIAN,E_MIXOLYDIAN,IONIAN,MIXOLYDIAN,HIGH,Chorus profression is I-Imaj7-I7; the only mode to borrow I7 from is Mixolydian
+EVT180,SG64,93,MODULATION,D#_AEOLIAN,D#_LOCRIAN,AEOLIAN,LOCRIAN,MEDIUM,Chord A does not exist in any other diatonic mode of D# besides Locrian
+EVT182,SG66,182,MODULATION,B_AEOLIAN,B_PHRYGIAN,AEOLIAN,PHRYGIAN,HIGH,"D7sus4 makes the (IV) contain a b7, which is incompatible with B Aeolian, so is thought to be borrowed from B Phrygian"
+EVT183,SG66,206,MODULATION,B_AEOLIAN,B_LYDIAN,AEOLIAN,LYDIAN,MEDIUM,"F natural appearing in the solo, this note could be borrowed from B Lydian or B Locrian"
+EVT184,SG67,4,MODULATION,G#_IONIAN,G#_PHRYGIAN,IONIAN,PHRYGIAN,HIGH,"C#m (iv)  and Amaj7 (bIImaj7) are not in the G# Ionian scale, are borrowed from the parallel Phrygian; F#m (bvii) and E (bVI) come in later to support this scale"
+EVT187,SG70,68,MODULATION,D_IONIAN,D_AEOLIAN,IONIAN,AEOLIAN,MEDIUM,Gm6 (iv) is borrowed from D Aeolian
+EVT188,SG70,70,MODULATION,D_IONIAN,D_MELODIC_MINOR,IONIAN,MELODIC_MINOR,MEDIUM,Aaug (V+) is borrowed from D Melodic Minor
+EVT19,SG14,64,MODULATION,G_IONIAN,G_LYDIAN,IONIAN,LYDIAN,MEDIUM,"Song could be in D Mixolydian but either way A (II) is a borrowed chord, assuming song in G Ionian, borrowed from G Lydian"
+EVT191,SG70,143,MODULATION,D_IONIAN,D_AEOLIAN,IONIAN,AEOLIAN,MEDIUM,Am/G(v) not in D Ionian and borrowed from D Aeolian
+EVT193,SG71,5,MODULATION,D_AEOLIAN,D_PHRYGIAN,AEOLIAN,PHRYGIAN,HIGH,Eb/G as a (bII) chord that does not exist in D Aeolian is borrowed from D Phrygian
+EVT194,SG71,12,MODULATION,D_AEOLIAN,D_IONIAN,AEOLIAN,IONIAN,HIGH,"A (V) comes from the Ionian mode, is justified by further use in the chorus with D/F# (I), G (IV), and F#m (iii)"
+EVT197,SG71,117,MODULATION,D_AEOLIAN,D_HARMONIC_MINOR,AEOLIAN,HARMONIC_MINOR,MEDIUM,"F+ (bIII+) is not in D Aeolian, but is present in D Harmonic Minor"
+EVT20,SG14,87,MODULATION,G_IONIAN,G_DORIAN,IONIAN,DORIAN,MEDIUM,"Song could be in D Mixolydian but either way C7 (IV7) is a borrowed chord, assuming song in G Ionian, borrowed from G Dorian"
+EVT200,SG72,42,MODULATION,G#_AEOLIAN,G#_IONIAN,AEOLIAN,IONIAN,MEDIUM,"C# (IV) is not present in G# Aeolian, interpreted as borrowed from G# Ionian; supported by the use of Cm (iii) later in the song"
+EVT207,SG76,164,MODULATION,C_IONIAN,C_LYDIAN,IONIAN,LYDIAN,HIGH,"Outro introduces a D6 chord (II6) which is not in C Ionian, can be interpreted as borrowing from Lydian"
+EVT209,SG77,11,MODULATION,B_AEOLIAN,B_IONIAN,AEOLIAN,IONIAN,MEDIUM,"B/F# (I) does not exist in B Aeolian, is borrowed from parallel Ionian mode"
+EVT212,SG77,23,MODULATION,G_MIXOLYDIAN,G_DORIAN,MIXOLYDIAN,DORIAN,HIGH,"C7 (IV7) does not exist in G Mixolydian, exists in G Dorian"
+EVT213,SG77,26,MODULATION,G_MIXOLYDIAN,G_LOCRIAN,MIXOLYDIAN,LOCRIAN,HIGH,"Ab - Db (bII - bV) does not exist in G Mixolydian, is in G Locrian"
+EVT214,SG77,31,MODULATION,G_MIXOLYDIAN,G_IONIAN_AUGMENTED_5TH,MIXOLYDIAN,IONIAN_AUGMENTED_5TH,HIGH,"G+ does not exist in any diatonic mode of G, but exists in the mode of harmonic minor: ionian augmented 5th"
+EVT218,SG77,90,MODULATION,F_IONIAN,F_LYDIAN,IONIAN,LYDIAN,HIGH,"G (II) is not in F Ionian, is borrowed from Lydian"
+EVT219,SG78,85,MODULATION,G_IONIAN,G_LYDIAN,IONIAN,LYDIAN,HIGH,"A (II) is not in G Ionian, borrowed from Lydian"
+EVT222,SG79,85,MODULATION,F_IONIAN,F_MIXOLYDIAN,IONIAN,MIXOLYDIAN,HIGH,"Bbsus4 (IVsus4) not in the Ionian mode of F, but the Mixolydian one in the chorus"
+EVT223,SG80,3,MODULATION,B_AEOLIAN,B_LYDIAN,AEOLIAN,LYDIAN,HIGH,"Bbm (vii) does not exist in Aeolian, is borrowed from B Lydian"
+EVT224,SG83,127,MODULATION,F_IONIAN,F_AEOLIAN,IONIAN,AEOLIAN,MEDIUM,"Fm (i) does not exist in F Ionian, interpreted as from F Aeolian"
+EVT225,SG84,3,MODULATION,A_AEOLIAN,A_IONIAN,AEOLIAN,IONIAN,MEDIUM,"F#5 (VI5) and later F#m does not come from the A Aeolian scale, but fits inside the parallel Ionian mode; use of D (IV) in the chorus and Bm (ii) in the verse support this interpretation"
+EVT226,SG84,4,MODULATION,A_AEOLIAN,A_PHRYGIAN,AEOLIAN,PHRYGIAN,MEDIUM,"Bb5 (bII5) does not exist in the A Aeolian scale or A Ionian scale, but fits in the A Phrygian scale"
+EVT227,SG84,143,MODULATION,A_AEOLIAN,A_LOCRIAN,AEOLIAN,LOCRIAN,HIGH,"Ebmaj7 (bVmaj7) does not exist in the A Aeolian scale, but the only diatonic scale it fits into is of A Aeolian"
+EVT23,SG18,0,MODULATION,A_IONIAN,A_PHRYGIAN,IONIAN,PHRYGIAN,HIGH,C6 (bIII6) & Bbmaj7add#11 in intro come from the parallel mode of A Phrygian
+EVT230,SG87,220,MODULATION,D_AEOLIAN,D_MIXOLYDIAN,AEOLIAN,MIXOLYDIAN,HIGH,"D7 (I7) and Bm (vi) used in outro belong to D Mixolydian and not the home mode of the song, D Aeolian"
+EVT232,SG88,162,MODULATION,D_IONIAN,D_DORIAN,IONIAN,DORIAN,HIGH,"F (bIII) and C (bVII) not present in D Ionian, shifts to D Dorian to borrow chords from that parallel mode"
+EVT233,SG89,230,MODULATION,Bb_MIXOLYDIAN,Bb_IONIAN,MIXOLYDIAN,IONIAN,MEDIUM,"Bbmaj7 (Imaj7) does not appear in Bb Mixolydian, interpreted as borrowed from parallel Ionian even if Lydian is an option"
+EVT234,SG91,63,MODULATION,A_AEOLIAN,A_PHRYGIAN,AEOLIAN,PHRYGIAN,HIGH,"Bbmaj9 (bII) and Gm (bvii) are not present in A Aeolian, are borrowed from the parallel Phrygian mode"
+EVT235,SG91,137,MODULATION,A_AEOLIAN,A_IONIAN,AEOLIAN,IONIAN,HIGH,"In interlude Dmaj9 (IV) and Bm (ii) are present but not in A Aeolian, borrowed from the parallel mode of A Ionian"
+EVT236,SG92,19,MODULATION,D_PHRYGIAN,D_IONIAN,PHRYGIAN,IONIAN,MEDIUM,"D (I) is not present in D Phrygian, interpreted as borrowed from D Ionian"
+EVT238,SG93,136,MODULATION,G_MIXOLYDIAN,G_AEOLIAN,MIXOLYDIAN,AEOLIAN,MEDIUM,"Bridge contains notes of A, Bb, C, D, Eb, F - shifts into G Aeolian for the bridge leaving G Mixolydian"
+EVT239,SG94,9,MODULATION,B_DORIAN,B_IONIAN,DORIAN,IONIAN,MEDIUM,Song routinely borrows the natural 7th degree from B Ionian despite the song mostly containing B Dorian notes
+EVT24,SG18,2,MODULATION,A_IONIAN,A_LYDIAN,IONIAN,LYDIAN,HIGH,B7 (and variants used) & Aadd#11 come from the parallel mode of A Lydian
+EVT240,SG95,83,MODULATION,C_AEOLIAN,C_PHRYGIAN,AEOLIAN,PHRYGIAN,MEDIUM,"Bbm (bvii) chord shows up in C Aeolian, not diatonic and interpreted as borrowed from C Phrygian"
+EVT244,SG97,35,MODULATION,C_AEOLIAN,C_IONIAN,AEOLIAN,IONIAN,HIGH,Song in C minor borrows chords F and C from the parallel Ionian mode
+EVT246,SG97,198,MODULATION,C_AEOLIAN,C_LOCRIAN,AEOLIAN,LOCRIAN,HIGH,"F# (bV) is only present in C Locrian, at least pertaining to diatonic modes of C"
+EVT249,SG97,209,MODULATION,C_AEOLIAN,C_LYDIAN,AEOLIAN,LYDIAN,HIGH,"Bm (vii) not diatonic to C Aeolian or Ionian, is diatonic to the parallel Lydian mode"
+EVT25,SG19,3,MODULATION,C_IONIAN,C_AEOLIAN,IONIAN,AEOLIAN,MEDIUM,Eb in intro could be borrowed from C Aeolian although Phrygian and Locrian are also possible
+EVT250,SG98,6,MODULATION,G#_AEOLIAN,G#_IONIAN,AEOLIAN,IONIAN,HIGH,"D# is not diatonic to G# Aeolian, is borrowed from G# Ionian; same with the chords Cm"
+EVT251,SG98,16,MODULATION,G#_AEOLIAN,G#_PHRYGIAN,AEOLIAN,PHRYGIAN,HIGH,A (bII) is borrwed from the parallel Phyrigian mode of G#
+EVT252,SG98,124,MODULATION,G#_AEOLIAN,G#_MIXOLYDIAN,AEOLIAN,MIXOLYDIAN,MEDIUM,"G#7 (I7) chord is outside of G# Aeolian, but can be borrowed from G# Mixolydian"
+EVT253,SG99,13,MODULATION,G#_AEOLIAN,G#_IONIAN,AEOLIAN,IONIAN,HIGH,"Chords C# (IV) and D# (V) are not in G# Aeolian, but are borrowed from G# Ionian"
+EVT254,SG100,28,MODULATION,C_IONIAN,C_AEOLIAN,IONIAN,AEOLIAN,MEDIUM,"Abmaj7 (bVImaj7) is not in C Ionian, interpreted as borrowed from the parallel Aeolian mode"
+EVT26,SG19,4,MODULATION,C_IONIAN,C_LYDIAN,IONIAN,LYDIAN,HIGH,D in intro is borrowed from the parallel Lydian mode
+EVT28,SG19,20,MODULATION,C_IONIAN,C_AEOLIAN,IONIAN,AEOLIAN,HIGH,Ab & Bb in borrowed from the parallel Aeolian mode
+EVT29,SG19,41,MODULATION,C_IONIAN,C_LOCRIAN,IONIAN,LOCRIAN,HIGH,Gb in prechorus borrowed from the parallel Locrian mode
+EVT3,SG1,14,MODULATION,E_AEOLIAN,E_MIXOLYDIAN,AEOLIAN,MIXOLYDIAN,HIGH,"Progression revolves around D, E, Em, Cadd9, G ; D and E belong to E mixolydian; Em, Cadd9, and G to E aeolian"
+EVT31,SG19,124,MODULATION,C_IONIAN,C_PHRYGIAN,IONIAN,PHRYGIAN,HIGH,Db (bII) in guitar solo borrowed from Phrygian mode
+EVT32,SG20,2,MODULATION,G_MIXOLYDIAN,G_AEOLIAN,MIXOLYDIAN,AEOLIAN,HIGH,"Cm, Eb belong to the parallel Aeolian scale of G; later in the song Am7dim5, Bb, Gm7 & Cm6 are used which also fit here"
+EVT33,SG20,8,MODULATION,G_MIXOLYDIAN,G_HARMONIC_MAJOR,MIXOLYDIAN,HARMONIC_MAJOR,MEDIUM,"F#dim7/D# & F#dim7 & Cmdim5/G belong to G Harmonic Major, the chords implying a G scale with a b6 but a natural 7, which does not exist in any diatonic scales; F#dim7 can also be in Ionian"
+EVT34,SG20,221,MODULATION,G_MIXOLYDIAN,G_LOCRIAN,MIXOLYDIAN,LOCRIAN,MEDIUM,"C# could only come from the parallel Locrian mode of G, assuming a diatonic mode"
+EVT35,SG21,200,MODULATION,G_IONIAN,G_AEOLIAN,IONIAN,AEOLIAN,HIGH,Bb6 that ends the song is borrowed from the parallel Aeolian mode of G
+EVT36,SG22,4,MODULATION,D_MIXOLYDIAN,D_IONIAN,MIXOLYDIAN,IONIAN,HIGH,A7sus4 chord that appears throughout song is borrowed from the parallel Ionian mode of D
+EVT42,SG25,0,MODULATION,A_IONIAN,A_AEOLIAN,IONIAN,AEOLIAN,HIGH,"Intro riff contains chords from A Ionian (A/C#), A Aeolian (Fmaj7, C6), and shared between both (B7sus4, A5, Esus4, Asus2); Ionian is better shown in the verse."
+EVT43,SG25,26,MODULATION,A_IONIAN,A_LYDIAN,IONIAN,LYDIAN,HIGH,"Verse progression shifts between A, Ab5, Asus4, Asus2: Ab5 is borrowed from Lydian. Refrain contains a B7 which belongs to A Lydian."
+EVT44,SG26,11,MODULATION,G_AEOLIAN,G_DORIAN,AEOLIAN,DORIAN,HIGH,"Intro/verse 1 progression contains chords that plant the song in G Aeolian, the chords E7b5, E7sus4, Em7 introduce a natural 6 while staying in minor; which can be observed in G Dorian"
+EVT46,SG26,120,MODULATION,G_AEOLIAN,G_PHRYGIAN,AEOLIAN,PHRYGIAN,HIGH,Ab6 and Bb in interlude belong to G Phrygian
+EVT48,SG26,132,MODULATION,G_AEOLIAN,G_MIXOLYDIAN,AEOLIAN,MIXOLYDIAN,MEDIUM,"Interlude contains C, which is a borrowed chord from G Mixolydian; could also be from Ionian"
+EVT5,SG2,15,MODULATION,G_IONIAN,G_AEOLIAN,IONIAN,AEOLIAN,MEDIUM,Chord Cm in a progression with key of G ionian is interpreted as borrowed from Aeolian as a iv is not present in Ionian; Phrygian or Locrian are also possible
+EVT57,SG26,218,MODULATION,G_AEOLIAN,G_LYDIAN,AEOLIAN,LYDIAN,HIGH,"G/B, A chords in bridge belong to G Lydian"
+EVT6,SG3,45,MODULATION,A_IONIAN,A_AEOLIAN,IONIAN,AEOLIAN,MEDIUM,"Chords G and Dsus4 in the chord progression are not a part of the beginning mode of A Ionian, instead being present in A Aeolian; Mixolydian or Dorian are also possible"
+EVT62,SG27,3,MODULATION,G_MIXOLYDIAN,G_PHRYGIAN,MIXOLYDIAN,PHRYGIAN,HIGH,"Dm (v) to G# (bII) in the intro, bII does not exist in the Mixolydian mode so interpreted as borrowed from Phrygian"
+EVT63,SG27,5,MODULATION,G_MIXOLYDIAN,G_IONIAN,MIXOLYDIAN,IONIAN,HIGH,"Where Dm (v) exists in G Mixolydian, the intro progression moves to D (V) from Ab, which exists in G Ionian"
+EVT64,SG27,8,MODULATION,G_MIXOLYDIAN,G_LOCRIAN,MIXOLYDIAN,LOCRIAN,HIGH,"Intro progression resolves to Db (bV), which does not exist in G Mixolydian and is borrowed from the Locrian mode of G"
+EVT65,SG28,27,MODULATION,B_AEOLIAN,B_IONIAN,AEOLIAN,IONIAN,HIGH,"Song in Bm; F# (V), B (I), and Eadd9/G# (IVadd9) chords belong to the parallel ionian scale"
+EVT66,SG28,88,MODULATION,B_AEOLIAN,B_PHRYGIAN,AEOLIAN,PHRYGIAN,HIGH,"Amadd11 (bvii), C (bII) does not exist in B Aeolian, is borrowed from the parallel phrygian scale"
+EVT67,SG28,93,MODULATION,B_AEOLIAN,B_DORIAN,AEOLIAN,DORIAN,HIGH,"E7/F# (IV7) does not exist in B Aeolian, is borrowed from the parallel dorian scale"
+EVT68,SG28,174,MODULATION,B_AEOLIAN,B_LYDIAN,AEOLIAN,LYDIAN,HIGH,"C#7 (II7) does not exist in B Aeolian, is borrowed from the parallel lydian scale"
+EVT7,SG6,23,MODULATION,G_IONIAN,G_DORIAN,IONIAN,DORIAN,HIGH,C7 does not exist in G Ionian but is heavily used throughout the song; chord is borrowed from the Dorian mode of G
+EVT70,SG30,8,MODULATION,E_AEOLIAN,E_PHRYGIAN,AEOLIAN,PHRYGIAN,MEDIUM,"Assuming the song in E Minor, the song would need to borrow from Phrygian to attain the F (bII) chord; also applies to the C (bVI) in the progression"
+EVT71,SG30,82,MODULATION,E_AEOLIAN,E_LYDIAN,AEOLIAN,LYDIAN,MEDIUM,"Assuming the song in E Minor, the chorus would need to borrow F#7 (II7) from Lydian"
+EVT73,SG30,153,MODULATION,E_MIXOLYDIAN,E_AEOLIAN,MIXOLYDIAN,AEOLIAN,MEDIUM,"In the new key, G is still used but now it is borrowed from the previous home Aeolian"
+EVT74,SG32,73,MODULATION,A_AEOLIAN,A_IONIAN,AEOLIAN,IONIAN,MEDIUM,"Chorus contains A (I) which is not present in A Aeolian, borrowed from parallel Ionian (could be Lydian or Mixolydian)"
+EVT75,SG34,4,MODULATION,F_IONIAN,F_AEOLIAN,IONIAN,AEOLIAN,MEDIUM,"Song contains Bbm (iv) throughout which does not belong in F Ionian, is borrowed from F Aeolian (could be Phrygian or Locrian)"
+EVT77,SG35,70,MODULATION,E_AEOLIAN,E_IONIAN,AEOLIAN,IONIAN,MEDIUM,"Chorus contains A (IV) and B7 (V7) which are not in E Aeolian, borrowed from the parallel Ionian mode"
+EVT84,SG36,105,MODULATION,B_MIXOLYDIAN,B_PHRYGIAN,MIXOLYDIAN,PHRYGIAN,HIGH,"Am (bVII) does not exist in the Mixolydian mode of B, is interpreted as borrowed from B Phrygian even if Locrian is also a candidate"
+EVT86,SG37,3,MODULATION,F_IONIAN,F_AEOLIAN,IONIAN,AEOLIAN,HIGH,Chords Db (bVI) and Eb (bVII) are borrowed from the parallel aeolian mode
+EVT87,SG39,3,MODULATION,D_IONIAN,D_AEOLIAN,IONIAN,AEOLIAN,HIGH,"Bassline contains both the major and minor third in the key of D, the chords being played under the change are D and Dm, supporting the major and minor switching"
+EVT88,SG41,16,MODULATION,F#_IONIAN,F#_AEOLIAN,IONIAN,AEOLIAN,MEDIUM,Chord E6 (bVII) in F# major borrows from Aeolian
+EVT89,SG41,182,MODULATION,F#_IONIAN,F#_LYDIAN,IONIAN,LYDIAN,MEDIUM,Chord G#6 (II) is borrowed from the Lydian mode of F#
+EVT90,SG42,0,MODULATION,D_IONIAN,D_AEOLIAN,IONIAN,AEOLIAN,MEDIUM,F /D (bIII) in intro is borrowed from D Aeolian; Bb/D (bVI) & Am/D (v) in verse are also borrowed from D Aeolian
+EVT91,SG42,66,MODULATION,D_IONIAN,D_MIXOLYDIAN,IONIAN,MIXOLYDIAN,MEDIUM,D7 (I7) in chorus borrowed from D Mixolydian
+EVT92,SG42,69,MODULATION,D_IONIAN,D_AEOLIAN,IONIAN,AEOLIAN,MEDIUM,"Bbmaj7 (bVImaj7) and Bb6/D are not present in D Ionian, borrowed from Aeolian"
+EVT95,SG43,31,MODULATION,C_IONIAN,C_AEOLIAN,IONIAN,AEOLIAN,HIGH,"Chords of Cm (i), Gm (v), Eb (bIII) are not in C Ionian, are borrowed from parallel Aeolian scale"
